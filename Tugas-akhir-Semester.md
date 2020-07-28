@@ -9,4 +9,12 @@
 4. selanjutnya pada loginkita buat login.component.ts kemudian arahkan halaman login ke dashboard dengan perintah
 ![17](https://user-images.githubusercontent.com/62327341/88686372-37e37180-d121-11ea-876c-006499ceae2d.png)
 
-5. selanjutnya 
+5. selanjutnya jangan uap untuk mengaktifkan servernya dengan cara ng serve pada cmd
+![123](https://user-images.githubusercontent.com/62327341/88688991-2a7bb680-d124-11ea-96ac-4a884f535899.png)
+
+6. kemudian salin localhost yang di cmd tadi lalu masukan ke crome dan akan mengahsilkan tampilan berikut
+![15](https://user-images.githubusercontent.com/62327341/88689293-81818b80-d124-11ea-9e77-afba8a325554.png)
+
+7. terakhit masukan user name dan password lalu akan menampilkan halaman baru
+![16](https://user-images.githubusercontent.com/62327341/88689459-b261c080-d124-11ea-93a1-8f9d3dd8e6ec.png)
+
