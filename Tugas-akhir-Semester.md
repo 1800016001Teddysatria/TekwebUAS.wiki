@@ -10,4 +10,4 @@
 4. selanjutnya pada loginkita buat login.component.ts kemudian arahkan halaman login ke dashboard dengan perintah
 ![17](https://user-images.githubusercontent.com/62327341/88686372-37e37180-d121-11ea-876c-006499ceae2d.png)
 
-5.
+5. selanjutnya 
